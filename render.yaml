@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: jp-front
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: FRONT_UUID
+        generateValue: true
